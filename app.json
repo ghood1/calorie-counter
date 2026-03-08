@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "CalorieCounter",
+    "slug": "calorie-counter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#5B5BD6"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.caloriecounter.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#5B5BD6"
+      },
+      "package": "com.caloriecounter.app",
+      "permissions": ["CAMERA"]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/calorie-counter"
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow CalorieCounter to access your camera to scan food barcodes."
+        }
+      ]
+    ]
+  }
+}
